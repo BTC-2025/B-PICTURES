@@ -1,0 +1,196 @@
+/* About Section Styles */
+.about {
+    position: relative;
+    background: var(--color-charcoal);
+    overflow: hidden;
+}
+
+/* Background Gradients */
+.about__background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+.about__gradient {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(100px);
+    opacity: 0.5;
+}
+
+.about__gradient--1 {
+    top: -20%;
+    right: -10%;
+    width: 500px;
+    height: 500px;
+    background: radial-gradient(circle, rgba(13, 27, 42, 0.8) 0%, transparent 70%);
+}
+
+.about__gradient--2 {
+    bottom: -10%;
+    left: -10%;
+    width: 400px;
+    height: 400px;
+    background: radial-gradient(circle, rgba(212, 175, 55, 0.1) 0%, transparent 70%);
+}
+
+/* Header */
+.about__header {
+    margin-bottom: var(--space-4xl);
+}
+
+/* Content Layout */
+.about__content {
+    display: grid;
+    gap: var(--space-4xl);
+}
+
+/* Story Section */
+.about__story {
+    position: relative;
+    padding-left: var(--space-2xl);
+}
+
+.about__story-accent {
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 3px;
+    background: var(--gradient-gold);
+    border-radius: 2px;
+}
+
+.about__story-title {
+    font-family: var(--font-display);
+    font-size: var(--text-2xl);
+    font-weight: 600;
+    color: var(--color-text-primary);
+    margin-bottom: var(--space-lg);
+}
+
+.about__story-text {
+    font-size: var(--text-lg);
+    color: var(--color-text-secondary);
+    line-height: 1.8;
+    margin-bottom: var(--space-lg);
+    max-width: 800px;
+}
+
+.about__story-text:last-child {
+    margin-bottom: 0;
+}
+
+/* Vision Cards Grid */
+.about__vision-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-xl);
+}
+
+/* Individual Card */
+.about__card {
+    position: relative;
+    background: rgba(26, 26, 26, 0.6);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: var(--radius-lg);
+    padding: var(--space-2xl);
+    text-align: center;
+    transition: all var(--transition-base);
+    overflow: hidden;
+}
+
+.about__card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: var(--gradient-gold);
+    opacity: 0;
+    transition: opacity var(--transition-base);
+}
+
+.about__card:hover {
+    transform: translateY(-8px);
+    border-color: rgba(212, 175, 55, 0.2);
+    box-shadow: var(--shadow-card);
+}
+
+.about__card:hover::before {
+    opacity: 1;
+}
+
+/* Card Glow Effect */
+.about__card-glow {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 200px;
+    height: 200px;
+    background: radial-gradient(circle, rgba(212, 175, 55, 0.15) 0%, transparent 70%);
+    opacity: 0;
+    transition: opacity var(--transition-base);
+    pointer-events: none;
+}
+
+.about__card:hover .about__card-glow {
+    opacity: 1;
+}
+
+/* Card Icon */
+.about__card-icon {
+    display: block;
+    font-size: var(--text-4xl);
+    margin-bottom: var(--space-lg);
+    filter: grayscale(0.3);
+    transition: filter var(--transition-base);
+}
+
+.about__card:hover .about__card-icon {
+    filter: grayscale(0);
+}
+
+/* Card Title */
+.about__card-title {
+    font-family: var(--font-display);
+    font-size: var(--text-xl);
+    font-weight: 600;
+    color: var(--color-gold);
+    margin-bottom: var(--space-md);
+}
+
+/* Card Description */
+.about__card-description {
+    font-size: var(--text-base);
+    color: var(--color-text-secondary);
+    line-height: 1.7;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .about__vision-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .about__vision-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .about__story {
+        padding-left: var(--space-lg);
+    }
+
+    .about__story-text {
+        font-size: var(--text-base);
+    }
+}

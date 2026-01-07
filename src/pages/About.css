@@ -1,0 +1,279 @@
+/* About Page Styles - Electric Cinema Theme */
+
+/* Hero */
+.about-page__hero {
+    position: relative;
+    min-height: 60vh;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    padding-top: 100px;
+}
+
+.about-page__hero-bg {
+    position: absolute;
+    inset: 0;
+    background:
+        radial-gradient(ellipse at 30% 50%, rgba(139, 92, 246, 0.15) 0%, transparent 60%),
+        linear-gradient(180deg, #04030a 0%, #0f0e1a 100%);
+    z-index: 1;
+}
+
+.about-page__hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse at center, transparent 0%, rgba(4, 3, 10, 0.6) 100%);
+    z-index: 2;
+}
+
+.about-page__hero-content {
+    position: relative;
+    z-index: 10;
+    max-width: 800px;
+}
+
+.about-page__hero-label {
+    display: inline-block;
+    font-size: var(--text-sm);
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--color-gold);
+    margin-bottom: var(--space-lg);
+}
+
+.about-page__hero-title {
+    font-family: var(--font-display);
+    font-size: var(--text-6xl);
+    font-weight: 700;
+    color: var(--color-text-primary);
+    margin-bottom: var(--space-xl);
+    line-height: 1.1;
+}
+
+.about-page__hero-desc {
+    font-size: var(--text-xl);
+    color: var(--color-text-secondary);
+    line-height: 1.7;
+}
+
+/* Story Section */
+.about-page__story {
+    padding: var(--space-5xl) 0;
+    background: var(--color-charcoal);
+}
+
+.about-page__story-content {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: var(--space-4xl);
+    align-items: center;
+}
+
+.about-page__story-text h2 {
+    font-family: var(--font-display);
+    font-size: var(--text-3xl);
+    font-weight: 700;
+    color: var(--color-text-primary);
+    margin-bottom: var(--space-xl);
+}
+
+.about-page__story-text p {
+    color: var(--color-text-secondary);
+    font-size: var(--text-lg);
+    line-height: 1.8;
+    margin-bottom: var(--space-lg);
+}
+
+.about-page__story-card {
+    width: 280px;
+    height: 280px;
+    background: linear-gradient(135deg, rgba(18, 16, 26, 0.9) 0%, rgba(15, 14, 26, 0.9) 100%);
+    border: 1px solid rgba(0, 212, 255, 0.2);
+    border-radius: var(--radius-xl);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-lg);
+    margin: 0 auto;
+    box-shadow: 0 0 60px rgba(0, 212, 255, 0.1);
+}
+
+.about-page__story-icon {
+    font-size: 4rem;
+}
+
+.about-page__story-tagline {
+    font-family: var(--font-display);
+    font-size: var(--text-lg);
+    font-weight: 300;
+    color: var(--color-text-muted);
+}
+
+/* Section Header */
+.about-page__section-header {
+    text-align: center;
+    margin-bottom: var(--space-4xl);
+}
+
+/* Values Section */
+.about-page__values {
+    padding: var(--space-5xl) 0;
+    background: var(--color-black);
+}
+
+.about-page__values-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--space-xl);
+}
+
+.about-page__value-card {
+    background: rgba(18, 16, 26, 0.8);
+    border: 1px solid rgba(139, 92, 246, 0.1);
+    border-radius: var(--radius-lg);
+    padding: var(--space-2xl);
+    text-align: center;
+    transition: all var(--transition-base);
+}
+
+.about-page__value-card:hover {
+    border-color: rgba(0, 212, 255, 0.4);
+    box-shadow: var(--shadow-glow-gold);
+    transform: translateY(-5px);
+}
+
+.about-page__value-icon {
+    display: block;
+    font-size: var(--text-4xl);
+    margin-bottom: var(--space-lg);
+}
+
+.about-page__value-card h3 {
+    font-family: var(--font-display);
+    font-size: var(--text-xl);
+    font-weight: 600;
+    color: var(--color-gold);
+    margin-bottom: var(--space-md);
+}
+
+.about-page__value-card p {
+    color: var(--color-text-secondary);
+    font-size: var(--text-base);
+    line-height: 1.6;
+}
+
+/* Offerings Section (What We'll Create) */
+.about-page__offerings {
+    padding: var(--space-5xl) 0;
+    background: var(--color-charcoal);
+}
+
+.about-page__offerings-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--space-xl);
+}
+
+.about-page__offering-card {
+    background: rgba(18, 16, 26, 0.8);
+    border: 1px solid rgba(139, 92, 246, 0.1);
+    border-radius: var(--radius-lg);
+    padding: var(--space-2xl);
+    text-align: center;
+    transition: all var(--transition-base);
+}
+
+.about-page__offering-card:hover {
+    border-color: rgba(0, 212, 255, 0.4);
+    box-shadow: var(--shadow-glow-gold);
+    transform: translateY(-5px);
+}
+
+.about-page__offering-icon {
+    display: block;
+    font-size: var(--text-4xl);
+    margin-bottom: var(--space-lg);
+}
+
+.about-page__offering-card h3 {
+    font-family: var(--font-display);
+    font-size: var(--text-lg);
+    font-weight: 600;
+    color: var(--color-text-primary);
+    margin-bottom: var(--space-sm);
+}
+
+.about-page__offering-card p {
+    color: var(--color-text-muted);
+    font-size: var(--text-sm);
+    line-height: 1.6;
+}
+
+/* Join Us CTA Section */
+.about-page__join {
+    padding: var(--space-5xl) 0;
+    background: var(--color-black);
+}
+
+.about-page__join-content {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto;
+    padding: var(--space-4xl);
+    background: linear-gradient(135deg, rgba(18, 16, 26, 0.9) 0%, rgba(15, 14, 26, 0.8) 100%);
+    border: 1px solid rgba(0, 212, 255, 0.2);
+    border-radius: var(--radius-xl);
+    box-shadow: 0 0 80px rgba(0, 212, 255, 0.1);
+}
+
+.about-page__join-icon {
+    display: block;
+    font-size: 3rem;
+    margin-bottom: var(--space-xl);
+}
+
+.about-page__join-content h2 {
+    font-family: var(--font-display);
+    font-size: var(--text-3xl);
+    font-weight: 700;
+    color: var(--color-text-primary);
+    margin-bottom: var(--space-lg);
+}
+
+.about-page__join-content p {
+    color: var(--color-text-secondary);
+    font-size: var(--text-lg);
+    line-height: 1.8;
+    margin-bottom: var(--space-2xl);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+
+    .about-page__values-grid,
+    .about-page__offerings-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-page__story-content {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .about-page__hero-title {
+        font-size: var(--text-4xl);
+    }
+
+    .about-page__values-grid,
+    .about-page__offerings-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-page__story-card {
+        width: 220px;
+        height: 220px;
+    }
+}
